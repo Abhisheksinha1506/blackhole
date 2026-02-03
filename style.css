@@ -1,0 +1,199 @@
+  html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #000;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+
+/* Controls Panel */
+.controls {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    z-index: 1000;
+    min-width: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.controls h3 {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+}
+
+.control-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.control-group label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #ccc;
+    min-width: 100px;
+}
+
+input[type="range"] {
+    width: 100px;
+    height: 4px;
+    background: #333;
+    outline: none;
+    border-radius: 2px;
+    -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: #4CAF50;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #4CAF50;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+.control-group span {
+    font-size: 12px;
+    color: #4CAF50;
+    font-weight: bold;
+    min-width: 30px;
+    text-align: right;
+}
+
+.presets {
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 15px;
+}
+
+.presets h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #ccc;
+}
+
+.preset-btn {
+    display: inline-block;
+    margin: 3px;
+    padding: 6px 12px;
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.preset-btn:hover {
+    background: #4CAF50;
+    border-color: #4CAF50;
+    transform: translateY(-1px);
+}
+
+.preset-btn:active {
+    transform: translateY(0);
+}
+
+.default-btn {
+    display: inline-block;
+    margin: 3px;
+    padding: 6px 12px;
+    background: #2196F3;
+    color: white;
+    border: 1px solid #1976D2;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.default-btn:hover {
+    background: #1976D2;
+    border-color: #1565C0;
+    transform: translateY(-1px);
+}
+
+.default-btn:active {
+    transform: translateY(0);
+}
+
+/* links styles are by maxoffsky.com */
+.links {
+  position: absolute; /* Positions the links block */
+  list-style: none; /* Removes default list bullets */
+  width: 180px;    /* Sets the width of the links block */
+  bottom: 40px;     /* Positions it from the bottom */
+  right: 20px;      /* Positions it from the right */
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  border-bottom: #222 1px solid; /* Darker border for bottom */
+  border-bottom: rgba(255,255,255,0.1) 1px solid; /* Lighter, transparent border */
+}
+
+.links li a {
+  transition: opacity 0.2s ease-out; /* Smooth opacity change on hover */
+  font-smoothing: subpixel-antialiased; /* Font rendering optimization */
+  font-family: 'Dosis', sans-serif;   /* Font family */
+  text-transform: uppercase;          /* Uppercase text */
+  text-align: right;                 /* Right-align text */
+  padding: 0.25em 0;                /* Vertical padding */
+  letter-spacing: 2px;               /* Letter spacing */
+  font-weight: 200;                  /* Light font weight */
+  font-size: 12px;                   /* Font size */
+  display: block;                    /* Makes the entire line clickable */
+  width: 100%;                       /* Occupies full width of <li> */
+  opacity: 0.4;                     /* Initial opacity (semi-transparent) */
+  color: #FFF;                       /* White text color */
+}
+.links li a:hover {
+  opacity: 0.8; /* Increased opacity on hover */
+}
+.links li .who:before {
+  opacity: 0.5;   /* Semi-transparent prefix */
+  content: '@';    /* Adds "@" before "by msurguy" */
+  float: left;     /* Floats the prefix to the left */
+}
+
+.links li .blog:before {
+  opacity: 0.5;   /* Semi-transparent prefix */
+  content: '</>';    /* Adds "&" before "Blog post" */
+  float: left;     /* Floats the prefix to the left */
+}
